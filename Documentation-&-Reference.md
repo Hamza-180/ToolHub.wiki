@@ -127,5 +127,12 @@ Implementeert Spring Security’s `UserDetailsService` interface en is verantwoo
 - **Beveiliging**: De `SecurityConfig` zorgt ervoor dat beveiligingsinstellingen zoals inloggen, uitloggen en autorisatie correct werken, door de juiste paden toegankelijk te maken of af te schermen.
 - **Wachtwoordcodering**: Zowel bij registratie als login wordt het wachtwoord gehasht met de `BCryptPasswordEncoder`, wat zorgt voor veilige opslag van wachtwoorden.
 
----
+# Reference
+OpenAI. (2024, November 15). ChatGPT conversation: ToolHub project [Webpagina]. Retrieved from https://chatgpt.com/share/674f3522-5d48-800c-84b0-8a715678f6a9
+
+OpenAI. (2024, November 20). ChatGPT conversation: Advanced configurations [Webpagina]. Retrieved from https://chatgpt.com/share/674f3592-5e7c-800c-a1bc-b90d5896d099
+
+Erasmushogeschool Brussel. (2024, November 13). Erasmushogeschool video: Lecture content [Video]. Retrieved from https://ehb.instructuremedia.com/embed/b70df4a0-c46f-4b86-a845-e04124d60a31
+
+Spring.io. (2024, November 15). Spring Boot: Building modern apps with Java [Webpagina]. Retrieved from https://spring.io/projects/spring-boot
 
