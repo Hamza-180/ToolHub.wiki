@@ -87,7 +87,7 @@ Beheert de reserveringen van gebruikers voor producten.
 Configureert de beveiliging van de applicatie door Spring Security te integreren voor gebruikersauthenticatie, autorisatie en sessiebeheer.
 
 #### Belangrijke Configuraties:
-- **`csrf().disable()`**: De CSRF-beveiliging wordt uitgeschakeld (vaak nodig voor API-gebaseerde applicaties).
+- **`csrf().enable()`**: De CSRF-beveiliging wordt ingeschakeld, wat nodig is om cross-site request forgery-aanvallen te voorkomen. Dit zorgt ervoor dat formulierverzoeken van legitieme gebruikers correct worden gevalideerd met een CSRF-token.
 - **`authorizeHttpRequests()`**: Definieert welke URL-patronen toegankelijk zijn en wie toegang heeft:
   - Pagina's zoals `/login` en `/register` zijn voor iedereen toegankelijk.
   - Alle andere aanvragen vereisen authenticatie.
