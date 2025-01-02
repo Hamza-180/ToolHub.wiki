@@ -1,5 +1,5 @@
 # ToolHub Project Documentatie
-## Op xamp moet je zelf een database aanmaken genaamd toolhub zodat spring het database herkent.
+## Op XAMPP moet je zelf een database aanmaken met de naam 'toolhub', zodat Spring de database kan herkennen.
 
 Welkom bij het **ToolHub** project! Dit platform stelt gebruikers in staat om producten te beheren, reserveringen te maken en zich te registreren/inloggen voor een gebruiksvriendelijke ervaring. Hieronder volgt een gedetailleerd overzicht van de belangrijkste componenten en configuraties binnen de ToolHub-toepassing.
 
