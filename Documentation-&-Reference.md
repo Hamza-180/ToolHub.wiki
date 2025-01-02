@@ -130,7 +130,7 @@ Implementeert Spring Security’s `UserDetailsService` interface en is verantwoo
 # Reference
 OpenAI. (2024, November 15). ChatGPT conversation: ToolHub project [Webpagina]. Retrieved from https://chatgpt.com/share/674f3522-5d48-800c-84b0-8a715678f6a9
 
-OpenAI. (2024, November 20). ChatGPT conversation: Advanced configurations [Webpagina]. Retrieved from https://chatgpt.com/share/674f3592-5e7c-800c-a1bc-b90d5896d099
+OpenAI. (2025, January 01). ChatGPT conversation: Security and login configuration [Webpagina]. Retrieved from https://chatgpt.com/share/67767206-0ee4-800c-a2a0-1d097d7b5647
 
 Erasmushogeschool Brussel. (2024, November 13). Erasmushogeschool video: Lecture content [Video]. Retrieved from https://ehb.instructuremedia.com/embed/b70df4a0-c46f-4b86-a845-e04124d60a31
 
