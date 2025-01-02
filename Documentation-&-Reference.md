@@ -128,7 +128,7 @@ Implementeert Spring Security’s `UserDetailsService` interface en is verantwoo
 - **Wachtwoordcodering**: Zowel bij registratie als login wordt het wachtwoord gehasht met de `BCryptPasswordEncoder`, wat zorgt voor veilige opslag van wachtwoorden.
 
 # Reference
-OpenAI. (2024, November 15). ChatGPT conversation: ToolHub project [Webpagina]. Retrieved from https://chatgpt.com/share/674f3522-5d48-800c-84b0-8a715678f6a9
+OpenAI. (2025, January 02). ChatGPT conversation: ToolHub project [Webpagina]. Retrieved from https://chatgpt.com/share/6776e599-22cc-800c-a90b-7e37ac74cfe8
 
 OpenAI. (2025, January 01). ChatGPT conversation: Security and login configuration [Webpagina]. Retrieved from https://chatgpt.com/share/67767206-0ee4-800c-a2a0-1d097d7b5647
 
