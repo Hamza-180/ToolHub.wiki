@@ -100,7 +100,7 @@ Configureert de beveiliging van de applicatie door Spring Security te integreren
 - **`httpBasic()`**: Voegt basisauthenticatie toe voor API-communicatie via HTTP Basic Authentication.
 - **`passwordEncoder()`**: Maakt een bean voor wachtwoordcodering met BCrypt.
 - **`authenticationManager()`**: Behandelt de authenticatie van de gebruiker op basis van de CustomUserDetailsService en passwordEncoder.
-
+- **` WebSecurityCustomizer()`**: De WebSecurityCustomizer zorgt ervoor dat statische bestanden zoals JavaScript en afbeeldingen niet door Spring Security worden beveiligd en zonder authenticatie toegankelijk zijn.
 ---
 
 ### 6. **UserServiceImpl.java** (Gebruikersservice Implementatie)
